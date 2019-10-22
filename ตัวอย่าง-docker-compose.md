@@ -25,6 +25,8 @@ services:
 ```
 $ ls
 addons/ docker-compose.yml
+$ ls addons/
+accounting_pdf_reports/
 $ docker-compose.exe up -d
 Creating temp_db_1 ... done
 Creating temp_web_1 ... done
