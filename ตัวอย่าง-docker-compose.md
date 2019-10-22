@@ -23,6 +23,8 @@ services:
 
 รัน docker-compose
 ```
+$ ls
+addons/ docker-compose.yml
 $ docker-compose.exe up -d
 Creating temp_db_1 ... done
 Creating temp_web_1 ... done
