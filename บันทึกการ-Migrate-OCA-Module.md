@@ -9,7 +9,9 @@
 ## เช็ค issue
 กรณีที่มีการอัปเกรด Odoo เช่นจาก v12 เป็น v13 ทาง OCA ก็จะเริ่ม migrate โมดูลต่างตาม. เช่น repository OCA/partner-contact จะมีการออก issue เช่น "Migration to version 13.0" 
 [[images/helpwant.png]]
-[[images/migrate_todo.png]]
+
+[["images/migrate_todo.png"]]
+
 ใน issue หัวข้อนี้จะมี link TODO เป็นขั้นตอนว่าต้องทำอะไรบ้าง สรุปคือ
 ### ก่อนจะ migrate
 1. อ่านเอกสาร OCA ที่เกี่ยวข้องกับ[การเขียนโค้ดตามรูปแบบที่ OCA กำหนด](https://odoo-community.org/page/contributing)
@@ -28,4 +30,9 @@
     $MODULE: the name of the module you want to migrate
     $USER_ORG: your GitHub login or organization name
 
-อาจจะตั้งตัวแปรต่าง
+อาจจะตั้งตัวแปรต่างๆดังนี้
+```
+$ REPO=partner-contac
+$ MODULE=base_country_state_translatable
+$ USER_ORG=poonlap
+```
