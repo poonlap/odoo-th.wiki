@@ -50,7 +50,7 @@ $ USER_ORG=poonlap
 ทำตามขั้นตอนเอกสาร
 ```
 poonlap@DESKTOP-37AI1I5 ~/test
-$ git clone https://github.com/OCA/$REPO -b 13.0 **# clone REPO จาก OCA**
+$ git clone https://github.com/OCA/$REPO -b 13.0 
 Cloning into 'partner-contact'...
 remote: Enumerating objects: 170, done.
 remote: Counting objects: 100% (170/170), done.
