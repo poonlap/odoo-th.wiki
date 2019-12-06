@@ -161,7 +161,9 @@ $ git push $USER_ORG 13.0-mig-$MODULE --set-upstream
 [[images/pull_request.png]]
 
 ทำการ New Pull request หัวข้อเป็น [13.0] [MIG] ชื่อโมดูล. ถ้าไม่มีปัญหาอะไรก็ commit PR (Pull Request) แล้วรอ comment จากผู้ดูแล. 
-อาจจะไปเขียน comment ใน issue ว่าเราได้ทำ PR # แจ้งให้ทราบเพิ่มก็ได้.
+
+[[images/PR_title.png]]
+
+และอาจจะไปเขียน comment แจ้งใน issue migration ด้วยก็ได้ว่าได้ทำ PR แล้ว.
 
 [[images/issue_PR.png]]
-
