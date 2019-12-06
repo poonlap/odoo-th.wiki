@@ -15,7 +15,7 @@
 
 ใน issue หัวข้อนี้จะมี link TODO เป็นขั้นตอนว่าต้องทำอะไรบ้าง สรุปคือ
 ### ก่อนจะ migrate
-Fork REPO ที่ต้องจะ migrate มาไว้ก่อน
+Fork REPO ที่ต้องการจะ migrate มาไว้ก่อน
 1. อ่านเอกสาร OCA ที่เกี่ยวข้องกับ[การเขียนโค้ดตามรูปแบบที่ OCA กำหนด](https://odoo-community.org/page/contributing)
 2. สมัคร mailing list เพื่อติดตามความคืบหน้าของ repository ที่สนใจ
 3. เขียนข้อความลงใน issue ว่าต้องการช่วย migrate โมดูลอะไร
