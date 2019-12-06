@@ -10,7 +10,7 @@
 กรณีที่มีการอัปเกรด Odoo เช่นจาก v12 เป็น v13 ทาง OCA ก็จะเริ่ม migrate โมดูลต่างตาม. เช่น repository OCA/partner-contact จะมีการออก issue เช่น "Migration to version 13.0" 
 [[images/helpwant.png]]
 
-["images/migrate_todo.png"]
+["images/migration_todo.png"]
 
 ใน issue หัวข้อนี้จะมี link TODO เป็นขั้นตอนว่าต้องทำอะไรบ้าง สรุปคือ
 ### ก่อนจะ migrate
