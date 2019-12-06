@@ -1,5 +1,6 @@
 # เกริ่นนำ
-ในระบบ Odoo 13 เกี่ยวกับ contact จะมีเรื่องของชื่อจังหวัด ซึ่งมันเป็น field ที่แปลภาษาไม่ได้. 
+บันทึกนี้เป็นการสรุปการ migrate โมดูล OCA โดยมีตัวอย่างเป็น partner-contact/base_country_state_translatable. 
+เหตุผลที่ต้องการ migrate เพราะในระบบ Odoo 13 เกี่ยวกับ contact จะมีเรื่องของชื่อจังหวัด ซึ่งมันเป็น field ที่แปลภาษาไม่ได้. 
 
 [[images/state_translate_false.png]]
 
